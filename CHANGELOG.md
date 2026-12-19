@@ -1,3 +1,7 @@
+## [0.4.2](https://github.com/FAZuH/python-faz-bot-core/compare/v0.4.1...v0.4.2) (2026-12-19)
+
+
+
 ## [0.4.1](https://github.com/FAZuH/python-faz-bot-core/compare/v0.4.0...v0.4.1) (2024-11-30)
 
 
@@ -26,15 +30,6 @@
 
 
 ## [0.2.1](https://github.com/FAZuH/python-faz-bot-core/compare/v0.2.0...v0.2.1) (2024-11-26)
-
-
-
-# [0.2.0](https://github.com/FAZuH/python-faz-bot-core/compare/v0.1.5...v0.2.0) (2024-11-26)
-
-
-### Features
-
-* Improve dev scripts ([79c2f96](https://github.com/FAZuH/python-faz-bot-core/commit/79c2f9645c187c069125f2dc1dc48485a9d90019))
 
 
 
